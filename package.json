@@ -1,0 +1,33 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "Браузерная игра",
+  "keywords": [
+    "игра"
+  ],
+  "homepage": "https://github.com/ursula-urs/defender-game#readme",
+  "bugs": {
+    "url": "https://github.com/ursula-urs/defender-game/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ursula-urs/defender-game.git"
+  },
+  "license": "ISC",
+  "author": "Tanya",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.29.17",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "eslint": "^8.57.1"
+  },
+  "dependencies": {
+    "core-js": "^3.51.0"
+  }
+}
